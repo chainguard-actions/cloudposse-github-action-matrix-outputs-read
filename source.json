@@ -4,9 +4,8 @@
   "version": "0.1.2",
   "commit_sha": "e0de318159d7139fb9e5f1d59e7f43f91d1d0904",
   "url": "https://github.com/cloudposse/github-action-matrix-outputs-read",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2",
-  "dependency_fingerprint": "sha256:b806c2ac70fb97b039118f8717e139dac59c9e449eaaecfd676dec24638b02ed"
+  "harden_agent_version": "2"
 }
